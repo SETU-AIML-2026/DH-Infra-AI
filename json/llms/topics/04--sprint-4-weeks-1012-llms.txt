@@ -30,3 +30,12 @@ Model serving, inference APIs, deployment and operational AI systems
 ### Notebook : Lab 10: Model Serving and Inference Service
 
  
+## Unit :  Week 11: Scalable Inference and Performance Testing
+
+ 
+### Talk : Lecture 11: Scalable Inference and Performance Testing
+
+ 
+### Talk : Lecture 11: Further Reading
+
+ 
