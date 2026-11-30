@@ -1495,6 +1495,15 @@ Model serving, inference APIs, deployment and operational AI systems
 #### Talk : Lecture 11: Further Reading
 
  
+### Unit :  Lab (2 hours)
+
+ 
+#### Talk : Lab 11: Getting Started Guide
+
+ 
+#### Notebook : Lab 11: Load Testing and Scaling
+
+ 
 ## Topic : Assessment milestone guides and grading rubrics.
 
  
