@@ -1495,6 +1495,9 @@ Model serving, inference APIs, deployment and operational AI systems
 #### Talk : Lecture 11: Further Reading
 
  
+#### Panelvideo : Lecture 11: Scalable Inference and Performance Testing Recording
+
+ 
 ### Unit :  Lab (2 hours)
 
  
