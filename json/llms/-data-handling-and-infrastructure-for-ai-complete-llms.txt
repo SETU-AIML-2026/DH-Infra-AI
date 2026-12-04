@@ -1483,6 +1483,9 @@ Model serving, inference APIs, deployment and operational AI systems
 #### Talk : Lab 10: Student Guide 2
 
  
+#### Panelvideo : Lab 10: Model Serving Walkthrough
+
+ 
 #### Notebook : Lab 10: Model Serving and Inference Service
 
  
