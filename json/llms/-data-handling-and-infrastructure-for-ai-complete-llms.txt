@@ -1510,7 +1510,7 @@ Model serving, inference APIs, deployment and operational AI systems
 #### Notebook : Lab 11: Load Testing and Scaling
 
  
-### Unit : 
+### Unit :  Week 12: Continuous Training and Model Lifecycle
 
  
 #### Talk : Lecture 12: Continuous Training and Model Lifecycle
