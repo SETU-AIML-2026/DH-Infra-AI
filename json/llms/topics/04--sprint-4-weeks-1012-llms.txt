@@ -63,3 +63,6 @@ Model serving, inference APIs, deployment and operational AI systems
 ### Talk : Lecture 12: Further Reading
 
  
+### Panelvideo : Lecture 12: Continuous Training and Model Lifecycle Recording
+
+ 
