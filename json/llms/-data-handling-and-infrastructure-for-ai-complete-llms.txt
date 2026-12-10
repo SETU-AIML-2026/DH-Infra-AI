@@ -1522,6 +1522,15 @@ Model serving, inference APIs, deployment and operational AI systems
 #### Panelvideo : Lecture 12: Continuous Training and Model Lifecycle Recording
 
  
+### Unit :  Lab (2 hours)
+
+ 
+#### Talk : Lab 12: Getting Started Guide
+
+ 
+#### Notebook : Lab 12: Continuous Training
+
+ 
 ## Topic : Assessment milestone guides and grading rubrics.
 
  
